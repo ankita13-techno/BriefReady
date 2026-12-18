@@ -24,7 +24,7 @@
 - **Decision Map:** Transparent settled vs. unsettled count across 7 core brief decisions (`Deliverables`, `Pages / Screens`, `Features`, `Content Owner`, `Timeline / Deadline`, `Revisions`, `Definition of Done`).
 - **Assumption Jar:** Add working assumptions explicitly tagged `"Our assumption — needs approval"`, automatically turning each into a client confirmation question.
 - **Editable Draft Brief, Checklist & Prioritised Questions:** Full inline editing, add/remove controls, and Blocker / Important / Nice to know grouping.
-- **Copy & Print Export:** One-click **Copy Brief**, **Copy Checklist**, **Copy Client Questions**, **Copy All (Plain Text)**, and **Print / Save as PDF** (`@media print` stylesheet).
+- **Copy & Print Export:** One-click **Copy Brief**, **Copy Checklist**, **Copy Client Questions**, **Copy All (Plain Text)**, and **Print / Save as PDF** 
 
 ---
 
